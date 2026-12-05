@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Library Tracker</title>
+</head>
+
+<body>
+    <h1>My Library</h1>
+
+    <form action="/search" method="GET">
+        <input type="search" name="find" id="find" placeholder="Search" />
+        <button type="submit">Dhoondo yaar !!</button>
+        <ul>
+            {% for ele in similar %}
+            <li>
+                {{ ele["title"] }}
+                {{ ele["status"] }}
+                {{ ele["rating"] }}
+            </li>
+            {% endfor %}
+        </ul>
+    </form>
+
+    <form action="/authors" method="GET">
+        <button>Author assemble</button>
+    </form>
+
+    <!-- Add Book Form -->
+    <form action="/add" method="POST">
+        <input type="text" name="title" placeholder="Enter book title" required>
+        <button type="submit">Add Book</button>
+        <div class="status_curr">
+            <input type="radio" name="status" value="reading" id="reading" required />
+            <label for="reading">reading</label>
+            <input type="radio" name="status" value="wishlist" id="wishlist" />
+            <label for="wishlist">wishlist</label>
+            <input type="radio" name="status" value="done" id="done" />
+            <label for="done">done</label>
+        </div>
+        <div class="rate">
+            <input type="range" min="1" max="5" class="slider" id="rating" name="rating">
+        </div>
+    </form>
+
+    <!-- List Books -->
+    <ul>
+        {% for book in books %}
+        <li>
+            {{ book["title"] }}
+            {{ book["status"] }}
+            {{ book["rating"] }}
+            <form action="/delete/{{ book['rowid'] }}" method="POST" style="display:inline;">
+                <button type="submit">Delete</button>
+            </form>
+        </li>
+        {% endfor %}
+    </ul>
+</body>
+
+</html>

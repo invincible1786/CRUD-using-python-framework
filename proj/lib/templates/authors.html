@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Library Tracker</title>
+</head>
+
+<body>
+    <h1>Hall of Fame</h1>
+
+    <!-- List Authors -->
+    <ul>
+        {% for name, titles in auths.items() %}
+        <li>
+            {{ name }}
+            <ul>
+                {% for title in titles %}
+                <li>{{ title }}</li>
+                {% endfor %}
+            </ul>
+        </li>
+        {% endfor %}
+    </ul>
+
+    <form action="/" method="GET">
+        <button>Home</button>
+    </form>
+</body>
+
+</html>
