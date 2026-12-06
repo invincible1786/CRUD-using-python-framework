@@ -1,0 +1,8 @@
+Job Description
+
+A full stack developer at Corridor Platform works on applications which help to build data pipelines, analytics, and GenAI applications for financial institutions. The work can range from developing UIs, creating APIs, structuring databases, working with code generation tools, managing async tasks, writing logic to scale for Big Data - all while writing quality code which is ready for production. What we're looking for: Experience with Python, NodeJS, Java, or similar Web dev skills (HTML, CSS, JS) and API/database knowledge Bonus: exposure to LLMs, cloud, or big data domains.
+
+Required Skill Set :
+Languages: Python, Javascript, 
+Frameworks: Flask, FastAPI, Angular, 
+Libraries: DuckDB, SQLALCHEMY, Marshmallow, Pydantic
